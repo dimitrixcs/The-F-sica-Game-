@@ -1,0 +1,8 @@
+# Segredos locais: nunca versionar nem publicar
+.env
+.env.local
+.env.*.local
+# Mantém o modelo de configuração disponível
+!.env.example
+node_modules/
+.netlify/
